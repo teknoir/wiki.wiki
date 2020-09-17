@@ -49,7 +49,7 @@ In this tutorial we will show you how to add a new device to a namespace using t
      - Password: Enter the password for the network.
      - Country Code: Enter the country code for the network.  A full list of country codes can be found [here](https://github.com/recalbox/recalbox-os/wiki/Wifi-country-code-(EN)).
 
-> *Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.*
+`Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.`
 
    - **Metadata** (optional)
 
