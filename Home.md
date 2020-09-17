@@ -7,7 +7,7 @@ X. Device Management
 [Troubleshooting Devices](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 Y. Application Management  
-[Troubleshooting Devices](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+[Updating Apps](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 
 Z.
 
