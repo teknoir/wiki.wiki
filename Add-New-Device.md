@@ -59,10 +59,6 @@ In this tutorial we will show you how to add a new device to a namespace using t
      - Key: Enter keyword for the metadata (example: *city*).
      - Value: Enter value for the corresponding keyword metadata (example: *new york*).
 
-   - **Hardware** (required)
-
-     - Hardware: Select type of device or device architecture.
-
 4. Click the **Add** button to create the device image.
 
 
