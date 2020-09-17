@@ -51,8 +51,6 @@ In this tutorial we will show you how to add a new device to a namespace using t
 
 > *Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.*
 
-4. Fill out the input fields:
-
    - **Metadata** (optional)
 
      - Add Label: Use this button to add an additional row of *key* and *value*.
