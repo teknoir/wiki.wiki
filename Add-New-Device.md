@@ -122,7 +122,7 @@ When the device image is being created you are automatically transfered to the *
 
 1. To verify that the device is working and is connected to your account/namespace, simply visit the **Device** page in the Teknoir Console and refresh the list using the **Update** button.
 
-> It takes a couple of minutes for the device to boot up and connect depending on the hardware configuration.
+> *It takes a couple of minutes for the device to boot up and connect depending on the hardware configuration.*
 
 
 
