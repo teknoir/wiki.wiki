@@ -1,5 +1,3 @@
-# Add new device
-
 In this tutorial we will show you how to add a new device to a namespace using the Teknoir Console.
 
 **Steps:**
@@ -24,9 +22,9 @@ In this tutorial we will show you how to add a new device to a namespace using t
 ## Create a configured device image
 
 1. Access the Teknoir Console and navigate to the main dashboard using the left side menu option **Home**.
-2. Click **Add a device** under the Quick shortcuts section:
+2. Click **Add a device** under the **Quick shortcuts** section:
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/add-a-device.png" alt="add-a-device" style="zoom:50%;" />
+<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />
 
 3. Fill out the input fields:
 
@@ -69,7 +67,7 @@ When the device image is being created you are automatically transfered to the *
 
 > Please note that it can take anywhere from 15 to 45 minutes for the image to be created. The is highly dependent on the hardware configuration. Take a break and refresh the **Device** page when you're back. The **Download Image** icon will confirm when the image is ready for download.
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/image-status.png" alt="image-status" style="zoom:50%;" />
+<img src="https://i.ibb.co/GVJRfSD/image-status.png" alt="image-status" style="zoom:50%;" />
 
 
 
@@ -77,7 +75,7 @@ When the device image is being created you are automatically transfered to the *
 
    
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/download-image.png" alt="download-image" style="zoom:50%;" />
+<img src="https://i.ibb.co/CWvdyyV/download-image.png" alt="download-image" style="zoom:50%;" />
 
 
 
@@ -88,7 +86,7 @@ When the device image is being created you are automatically transfered to the *
 
 
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/balenaEtcher-1.png" alt="balenaEtcher-1" style="zoom:50%;" />
+<img src="https://i.ibb.co/NY3yF6S/balena-Etcher-1.png" alt="balenaEtcher-1" style="zoom:50%;" />
 
 
 
@@ -96,7 +94,7 @@ When the device image is being created you are automatically transfered to the *
 
 
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/balenaEtcher-2.png" alt="balenaEtcher-2" style="zoom:50%;" />
+<img src="https://i.ibb.co/rx4M7PS/balena-Etcher-2.png" alt="balenaEtcher-2" style="zoom:50%;" />
 
 
 
@@ -104,7 +102,7 @@ When the device image is being created you are automatically transfered to the *
 
 
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/balenaEtcher-3.png" alt="balenaEtcher-3" style="zoom:50%;" />
+<img src="https://i.ibb.co/0Mgw0f8/balena-Etcher-3.png" alt="balenaEtcher-3" style="zoom:50%;" />
 
 
 
@@ -112,7 +110,7 @@ When the device image is being created you are automatically transfered to the *
 
 
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/balenaEtcher-4.png" alt="balenaEtcher-4" style="zoom:50%;" />
+<img src="https://i.ibb.co/nMFxTzc/balena-Etcher-4.png" alt="balenaEtcher-4" style="zoom:50%;" />
 
 
 
@@ -128,7 +126,7 @@ When the device image is being created you are automatically transfered to the *
 
 
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/update-device-list.png" alt="update-device-list" style="zoom:50%;" />
+<img src="https://i.ibb.co/jbtqVZp/update-device-list.png" alt="update-device-list" style="zoom:50%;" />
 
 
 
@@ -136,7 +134,7 @@ When the device image is being created you are automatically transfered to the *
 
 
 
-<img src="/Users/andreas/Desktop/documentation/device-management/add-new-device/img/device-connected.png" alt="device-connected" style="zoom:50%;" />
+<img src="https://i.ibb.co/ry8Nymb/device-connected.png" alt="device-connected" style="zoom:50%;" />
 
 
 
