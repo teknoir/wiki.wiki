@@ -1,3 +1,5 @@
+# Add new device
+
 In this tutorial we will show you how to add a new device to a namespace using the Teknoir Console.
 
 **Steps:**
