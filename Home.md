@@ -16,7 +16,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 # Device Management  
 
-### Adding New Devices  
+### Add, Edit & Delete  
 * [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 ### Troubleshooting Devices  
 * [Troubleshooting Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
