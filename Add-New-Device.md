@@ -141,9 +141,3 @@ When the device image is being created you are automatically transfered to the *
 
 
 This concludes the tutorial on how to add a new device to your namespace.
-
-
-
-## Troubleshooting
-
-Under construction.
