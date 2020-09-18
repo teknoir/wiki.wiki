@@ -8,29 +8,29 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-_* [Manage Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  _
-_* [Manage Billing (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  _
-_* [Delete Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device) _ 
+* [Manage Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Manage Billing (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Delete Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device) 
 
 ### The Platform 
-_* [Introduction (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  _
-_* [Features (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices) _ 
+* [Introduction (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Features (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices) 
 
 ### Crash Courses 
-_* [The Smarter Security Cam (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  _
+* [The Smarter Security Cam (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 # Device Management  
 
 ### Add, Edit & Delete  
 * [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-_* [Edit Device (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  _
+* [Edit Device (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 * [Delete Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 ### Apps
 * [Add App To Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)   
 * [Delete App From Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 ### Troubleshooting Devices  
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
-_* [Troubleshoot Remote Device (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  _
+* [Troubleshoot Remote Device (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 # Application Development  
 ### Creating Apps
