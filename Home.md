@@ -16,12 +16,12 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 # Device Management  
 
-### 2.1 Adding New Devices  
+### Adding New Devices  
 [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-### 2.2 Troubleshooting Devices  
+### Troubleshooting Devices  
 [Troubleshooting Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
-### 3. Application Management  
+# Application Management  
 3.1 Create App
 [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 3.2 Update App
