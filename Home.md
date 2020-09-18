@@ -26,8 +26,8 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * [Edit Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 * [Delete Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 ### Troubleshooting Devices  
-* [Troubleshoot Remotely](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
-* [Troubleshoot Remotely](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Troubleshoot Remote Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 # Application Development  
 ### Creating Apps
