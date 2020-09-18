@@ -37,7 +37,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 ### Creating Apps
 * [Create New App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 ### Update Apps
-* [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
+* [Update App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 
 # Training
 
