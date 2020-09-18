@@ -35,5 +35,5 @@ Here you will find our constantly growing archive of guides and tutorials that w
 ### Update App
 * [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 
-### 3. Training
+# Training
 
