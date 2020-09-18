@@ -7,17 +7,17 @@ Here you will find our constantly growing archive of guides and tutorials that w
 # Getting Started  
 
 ### Account Management  
-* [Create New Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-* [Manage Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-* [Manage Billing](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-* [Delete Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Create New Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Manage Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Manage Billing (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Delete Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 
 ### The Platform 
-* [Introduction](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
-* [Features](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Introduction (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Features (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 ### Crash Courses 
-* [The Smarter Security Cam](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [The Smarter Security Cam (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 # Device Management  
 
@@ -27,7 +27,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * [Delete Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 ### Troubleshooting Devices  
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
-* [Troubleshoot Remote Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Troubleshoot Remote Device (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 # Application Development  
 ### Creating Apps
