@@ -2,9 +2,9 @@ Welcome to the Teknoir Documentation.
 
 Here you will find our constantly growing archive of guides and tutorials that will help you get started in our platform.
 
-## Table of Contents  
-
 ### 1. Getting Started  
+***
+
 ### 1.1 Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 * [Manage Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
