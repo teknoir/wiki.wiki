@@ -26,8 +26,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * [Edit Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 * [Delete Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 ### Apps
-* [Add App To Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
-* [Update App On Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
+* [Add App To Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)   
 * [Delete App From Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 ### Troubleshooting Devices  
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
@@ -36,7 +35,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 # Application Development  
 ### Creating Apps
 * [Create New App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
-### Update Apps
+### Updating Apps
 * [Update App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 
 # Training
