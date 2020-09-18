@@ -18,11 +18,14 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 ### Add, Edit & Delete  
 * [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Edit Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* [Delete Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 ### Troubleshooting Devices  
-* [Troubleshooting Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Troubleshoot Remotely](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* [Troubleshoot Remotely](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
-# Application Management  
-### Create App
+# Application Development  
+### Creating Apps
 * [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 ### Update App
 * [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
