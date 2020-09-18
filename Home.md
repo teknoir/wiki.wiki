@@ -1,4 +1,4 @@
-Welcome to the Teknoir Documentation.  
+Welcome to the Teknoir Wiki.  
 
 Here you will find our constantly growing archive of guides and tutorials that will help you get started in our platform.
 
@@ -22,9 +22,9 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * [Troubleshooting Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 
 # Application Management  
-3.1 Create App
+### Create App
 * [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
-3.2 Update App
+### Update App
 * [Updating App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 
 ### 3. Training
