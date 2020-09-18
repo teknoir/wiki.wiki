@@ -8,7 +8,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-_* [Manage Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)_  
+* _[Manage Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)_  
 * [Manage Billing (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 * [Delete Account (UC)](https://github.com/teknoir/wiki/wiki/Add-New-Device) 
 
