@@ -30,7 +30,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * [Delete App From Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
 ### Troubleshooting Devices  
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
-* _[Troubleshoot Remote Device (UC)](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)_  
+* _[Troubleshoot Remote Device (UC)]()_  
 
 # Application Development  
 ### Creating Apps
