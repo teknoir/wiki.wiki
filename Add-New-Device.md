@@ -57,10 +57,9 @@ In this tutorial we will show you how to add a new device to a namespace using t
      - Key: Enter keyword for the metadata (example: *city*).
      - Value: Enter value for the corresponding keyword metadata (example: *new york*).
 
+4. Click the **Add** button to create the device image.  
+
 > *Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.*
-
-4. Click the **Add** button to create the device image.
-
 
 
 ## Flash the image to an SD-card
