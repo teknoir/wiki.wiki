@@ -45,7 +45,7 @@ In this tutorial we will show you how to add a new device to a namespace using t
      - Password: Set a password for the account. The password needs to be at least 8 characters long, and also contain at least: one uppercase, one lowercase and one number.
      - *SSH Authorized Public Key: Upcoming feature, not available yet.*
 
-   - **WiFi** (optional)
+   - **WiFi*** (optional)
 
      - SSID: Enter the name of the network you wish to grant the device access to.
      - Password: Enter the password for the network.
@@ -57,9 +57,9 @@ In this tutorial we will show you how to add a new device to a namespace using t
      - Key: Enter keyword for the metadata (example: *city*).
      - Value: Enter value for the corresponding keyword metadata (example: *new york*).
 
-4. Click the **Add** button to create the device image.  
+4. Click **Add** to create the device image.  
 
-> *Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.*
+> **Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.*
 
 
 ## Flash the image to an SD-card
