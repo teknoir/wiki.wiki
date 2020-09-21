@@ -22,10 +22,10 @@ In this tutorial we will show you how to add a new device to a namespace using t
 ## Create a configured device image
 
 1. Access the Teknoir Console and navigate to the main dashboard using the left side menu option **Home**.
-2. Click **Add a device** under the **Quick shortcuts** section:<br>
-<br>  
-<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" /><br>  
-<br>  
+2. Click **Add a device** under the **Quick shortcuts** section:   
+
+<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />   
+   
 3. Fill out the input fields:
 
    - **Name** (required)
@@ -64,35 +64,35 @@ In this tutorial we will show you how to add a new device to a namespace using t
 
 When the device image is being created you are automatically transfered to the **Device** list, which can also be accessed via the left side menu.
 
-> *Please note that it can take anywhere from 15 to 45 minutes for the image to be created. The is highly dependent on the hardware configuration. Take a break and refresh the **Device** page when you're back. The **Download Image** icon will confirm when the image is ready for download.*<br>
-<br>
-<img src="https://i.ibb.co/GVJRfSD/image-status.png" alt="image-status" style="zoom:50%;" /><br>
-<br>
-1. When ready, click the **Download Image** icon to download the device image to your computer.<br>
-<br>
-<img src="https://i.ibb.co/CWvdyyV/download-image.png" alt="download-image" style="zoom:50%;" /><br>
-<br>
+> *Please note that it can take anywhere from 15 to 45 minutes for the image to be created. The is highly dependent on the hardware configuration. Take a break and refresh the **Device** page when you're back. The **Download Image** icon will confirm when the image is ready for download.*
+
+<img src="https://i.ibb.co/GVJRfSD/image-status.png" alt="image-status" style="zoom:50%;" />
+
+1. When ready, click the **Download Image** icon to download the device image to your computer.
+
+<img src="https://i.ibb.co/CWvdyyV/download-image.png" alt="download-image" style="zoom:50%;" />
+
 2. Unzip the downloaded file ***image.zip*** to reveal the ***image.img*** device image file.
 3. Insert an SD-card into your memory card reader. The minimum requirement is a 8GB SD-card.
 4. Open **balenaEtcher**.
-5. Click **Flash from file** and browse to the file location of your device image (***image.img***). Select the file ***image.img*** and click **Open**.<br>
-<br>
-<img src="https://i.ibb.co/NY3yF6S/balena-Etcher-1.png" alt="balenaEtcher-1" style="zoom:50%;" /><br>
-<br>
-6. Next, click **Select target**.<br>
-<br>
-<img src="https://i.ibb.co/rx4M7PS/balena-Etcher-2.png" alt="balenaEtcher-2" style="zoom:50%;" /><br>
-<br>
-7. Select your ***SD Card Reader Media*** target, then click **Select (1)**.<br>
-<br>
-<img src="https://i.ibb.co/0Mgw0f8/balena-Etcher-3.png" alt="balenaEtcher-3" style="zoom:50%;" /><br>
-<br>
-8. Next, click **Flash!** to begin flashing the device image to the SD-card.<br>
-<br>
-<img src="https://i.ibb.co/nMFxTzc/balena-Etcher-4.png" alt="balenaEtcher-4" style="zoom:50%;" /><br>
-<br>
-9. When the flash and validation process is completed you have a device ready image on the SD-card. Insert the SD-card into your device and connect it to a power source to boot up the device and complete the installation.<br>
-<br>
+5. Click **Flash from file** and browse to the file location of your device image (***image.img***). Select the file ***image.img*** and click **Open**.
+
+<img src="https://i.ibb.co/NY3yF6S/balena-Etcher-1.png" alt="balenaEtcher-1" style="zoom:50%;" />
+
+6. Next, click **Select target**.
+
+<img src="https://i.ibb.co/rx4M7PS/balena-Etcher-2.png" alt="balenaEtcher-2" style="zoom:50%;" />
+
+7. Select your ***SD Card Reader Media*** target, then click **Select (1)**.
+
+<img src="https://i.ibb.co/0Mgw0f8/balena-Etcher-3.png" alt="balenaEtcher-3" style="zoom:50%;" />
+
+8. Next, click **Flash!** to begin flashing the device image to the SD-card.
+
+<img src="https://i.ibb.co/nMFxTzc/balena-Etcher-4.png" alt="balenaEtcher-4" style="zoom:50%;" />
+
+9. When the flash and validation process is completed you have a device ready image on the SD-card. Insert the SD-card into your device and connect it to a power source to boot up the device and complete the installation.
+
 ## Verify device status in the Teknoir Console
 
 1. To verify that the device is working and is connected to your account/namespace, simply visit the **Device** page in the Teknoir Console and refresh the list using the **Update** button.
