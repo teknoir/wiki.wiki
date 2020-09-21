@@ -25,8 +25,10 @@ In this tutorial we will show you how to add a new device to a namespace using t
 
 1. Access the Teknoir Console and navigate to the main dashboard using the left side menu option **Home**.
 2. Click **Add a device** under the **Quick shortcuts** section:
+  
 
 <img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />
+  
 
 3. Fill out the input fields:
 
@@ -67,8 +69,10 @@ In this tutorial we will show you how to add a new device to a namespace using t
 When the device image is being created you are automatically transfered to the **Device** list, which can also be accessed via the left side menu.
 
 > *Please note that it can take anywhere from 15 to 45 minutes for the image to be created. The is highly dependent on the hardware configuration. Take a break and refresh the **Device** page when you're back. The **Download Image** icon will confirm when the image is ready for download.*
+  
 
 <img src="https://i.ibb.co/GVJRfSD/image-status.png" alt="image-status" style="zoom:50%;" />
+  
 
 
 
