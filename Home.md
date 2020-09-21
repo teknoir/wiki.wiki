@@ -24,7 +24,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 ### Add, Edit & Delete  
 * [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
 * _[Edit Device (UC)]()_  
-* [Delete Device]()  
+* [Delete Device](https://github.com/teknoir/wiki/wiki/Delete-Device)  
 ### Apps
 * [Add App To Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)   
 * [Delete App From Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
