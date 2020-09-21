@@ -1,34 +1,31 @@
 [<- Table of Contents](https://github.com/teknoir/wiki/wiki)  
 
-In this tutorial we will show you how to add a new device to a namespace using the Teknoir Console.
+In this tutorial we will show you how to add a new device to a namespace using the Teknoir Console.  
 
-**Steps:**
+**Steps:**  
 
 1. Create a configured device image
 2. Flash the image to an SD-card
-3. Verify device status in the Teknoir Console
+3. Verify device status in the Teknoir Console  
 
-**Requirements:**
+**Requirements:**  
 
 - [ ] Access to the Teknoir Console and a namespace (done through registration)
 - [ ] An SD-card (Minimum 8GB, but certain hardware configurations might require more)
 - [ ] [balenaEtcher](https://www.balena.io/etcher/) (Free)
-- [ ] A supported device*
+- [ ] A supported device*  
 
 **We currently support Raspberry Pi (3-series, 4-series) and NVIDIA Jetson Nano*.  
 
 > *You also need a memory card reader to flash the image to the SD-card. If your computer doesn't have a memory card reader, you can [purchase an external one](https://www.amazon.com/s?k=Memory+Card+Readers) and connect it to your computer.*  
 
-## Create a configured device image
+## Create a configured device image  
 
 1. Access the Teknoir Console and navigate to the main dashboard using the left side menu option **Home**.
-2. Click **Add a device** under the **Quick shortcuts** section:   
-   
+2. Click **Add a device** under the **Quick shortcuts** section:  
 
-<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />    
-   
-
-   
+<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />  
+  
 3. Fill out the input fields:
 
    - **Name** (required)
