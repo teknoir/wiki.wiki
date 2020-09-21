@@ -64,14 +64,10 @@ In this tutorial we will show you how to add a new device to a namespace using t
 
 When the device image is being created you are automatically transfered to the **Device** list, which can also be accessed via the left side menu.
 
-> *Please note that it can take anywhere from 15 to 45 minutes for the image to be created. The is highly dependent on the hardware configuration. Take a break and refresh the **Device** page when you're back. The **Download Image** icon will confirm when the image is ready for download.*
-  
-
-<img src="https://i.ibb.co/GVJRfSD/image-status.png" alt="image-status" style="zoom:50%;" />
-  
-
-
-
+> *Please note that it can take anywhere from 15 to 45 minutes for the image to be created. The is highly dependent on the hardware configuration. Take a break and refresh the **Device** page when you're back. The **Download Image** icon will confirm when the image is ready for download.*<br />
+<br />
+<img src="https://i.ibb.co/GVJRfSD/image-status.png" alt="image-status" style="zoom:50%;" /><br />
+<br />
 1. When ready, click the **Download Image** icon to download the device image to your computer.
 
    
