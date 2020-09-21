@@ -59,7 +59,6 @@ In this tutorial we will show you how to add a new device to a namespace using t
 
 > **Adding WiFi credentials to the device configuration will allow the device to automatically connect to that nearby WiFi when booting up.*
 
-
 ## Flash the image to an SD-card
 
 When the device image is being created you are automatically transfered to the **Device** list, which can also be accessed via the left side menu.
@@ -99,18 +98,14 @@ When the device image is being created you are automatically transfered to the *
 
 > *It takes a couple of minutes for the device to boot up and connect depending on the hardware configuration.*
 
-
-
 <img src="https://i.ibb.co/jbtqVZp/update-device-list.png" alt="update-device-list" style="zoom:50%;" />
-
-
 
 2. When the device is connected, status will change from ***Never Seen*** to ***Alive!***.
 
-
-
 <img src="https://i.ibb.co/ry8Nymb/device-connected.png" alt="device-connected" style="zoom:50%;" />
 
-
-
 This concludes the tutorial on how to add a new device to your namespace.
+
+## Having problems?
+
+Maybe [this](https://github.com/teknoir/wiki/wiki/Troubleshoot-Local-Device) troubleshooting guide can be of help.
