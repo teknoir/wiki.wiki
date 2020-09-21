@@ -23,8 +23,11 @@ In this tutorial we will show you how to add a new device to a namespace using t
 
 1. Access the Teknoir Console and navigate to the main dashboard using the left side menu option **Home**.
 2. Click **Add a device** under the **Quick shortcuts** section:   
+   
 
-<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />   
+<img src="https://i.ibb.co/0958Fmr/add-a-device.png" alt="add-a-device" style="zoom:50%;" />    
+   
+
    
 3. Fill out the input fields:
 
