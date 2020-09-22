@@ -26,19 +26,19 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * _[Edit Device (UC)]()_  
 * [Delete Device](https://github.com/teknoir/wiki/wiki/Delete-Device)  
 ### Apps
-* [Add App To Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)   
-* [Delete App From Device](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
+* _[Add App To Device (UC)]()_   
+* _[Delete App From Device (UC)]()_  
 ### Troubleshooting Devices  
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 * _[Troubleshoot Remote Device (UC)]()_  
 
 # Application Development  
 ### Creating Apps
-* [Create New App (UC)]()  
+* _[Create New App (UC)]()_  
 ### Publishing Apps
-* [Publish App to App Store (UC)]() 
+* _[Publish App to App Store (UC)]()_ 
 ### Updating Apps
-* [Update App (UC)]()  
+* _[Update App (UC)]()_  
 
 # Training
 
