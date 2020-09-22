@@ -10,27 +10,27 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 
 ## Table of Contents
 
-**Getting Started**  
+**1. Getting Started**  
 * Account Management  
 * The Platform  
 * Crash Courses  
 
-**Device Management**  
+**2. Device Management**  
 * Add, Edit & Delete  
 * Apps  
 * Troubleshooting Devices  
 
-**Application Development**  
+**3. Application Development**  
 * Creating Apps  
 * Publishing Apps  
 * Updating Apps  
 
-**Training**  
+**4. Training**  
 * Creating Models   
 * Publishing Models
 * Updating Models   
 
-**App Store**  
+**5. App Store**  
 * Managing Apps   
 * Managing Ratings & Reviews
 
