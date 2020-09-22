@@ -27,7 +27,7 @@ Updating Apps
 
 **App Store**  
 
-![](https://i.ibb.co/YTKKbzx/divider.png)
+![](https://i.ibb.co/ggK6F8P/divider.png)
 
 # Getting Started  
 
