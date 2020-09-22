@@ -24,6 +24,9 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * Updating Apps  
 
 **Training**  
+* Creating Models   
+* Publishing Models
+* Updating Models   
 
 **App Store**  
 
