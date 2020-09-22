@@ -57,7 +57,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 * _[Troubleshoot Remote Device (UC)]()_  
 
-# Application Development  
+## Application Development  
 ### Creating Apps
 * _[Create New App (UC)]()_  
 ### Publishing Apps
