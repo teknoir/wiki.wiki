@@ -6,10 +6,6 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 > *Please note that this wiki is under construction (UC). We're working on getting the most fundamental parts ready as soon as possible. We appreciate your support and understanding in this regard.*
 
-
-***
-
-
 ## Table of Contents
 
 Getting Started  
