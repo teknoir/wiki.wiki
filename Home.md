@@ -36,7 +36,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 
 ![](https://i.ibb.co/ggK6F8P/divider.png)
 
-## Getting Started  
+## 1. Getting Started  
 
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Create-New-Account)  
@@ -51,7 +51,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Crash Courses 
 * _[The Smarter Security Cam (UC)]()_  
 
-## Device Management  
+## 2. Device Management  
 
 ### Add, Edit & Delete  
 * [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
@@ -64,7 +64,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 * _[Troubleshoot Remote Device (UC)]()_  
 
-## Application Development  
+## 3. Application Development  
 ### Creating Apps
 * _[Create New App (UC)]()_  
 ### Publishing Apps
@@ -72,7 +72,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Apps
 * _[Update App (UC)]()_  
 
-## Training   
+## 4. Training   
 ### Creating Models
 * _[Create New Model (UC)]()_  
 ### Publishing Models
@@ -80,5 +80,11 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Models
 * _[Update New Model (UC)]()_  
 
-## App Store
+## 5. App Store   
+### Managing Apps   
+* _[Add/Delete App From Account (UC)]()_  
+### Managing Ratings & Reviews   
+* _[View User Ratings (UC)]()_ 
+* _[Report User Ratings (UC)]()_ 
+
 
