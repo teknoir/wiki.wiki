@@ -27,6 +27,8 @@ Updating Apps
 
 **App Store**  
 
+![](https://i.ibb.co/YTKKbzx/divider.png)
+
 # Getting Started  
 
 ### Account Management  
