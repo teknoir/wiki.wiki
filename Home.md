@@ -1,3 +1,5 @@
+![](https://i.ibb.co/c1gTM17/Git-Hub-Wiki-Banner.png)   
+
 Welcome to the Teknoir Wiki.  
 
 Here you will find our constantly growing archive of guides and tutorials that will help you get started in our platform.  
