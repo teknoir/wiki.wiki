@@ -8,24 +8,24 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 ## Table of Contents
 
-Getting Started  
+**Getting Started** 
 Account Management  
 The Platform  
 Crash Courses  
 
-Device Management  
+**Device Management**  
 Add, Edit & Delete  
 Apps  
 Troubleshooting Devices  
 
-Application Development  
+**Application Development**  
 Creating Apps  
 Publishing Apps  
 Updating Apps  
 
-Training  
+**Training**  
 
-App Store  
+**App Store**  
 
 # Getting Started  
 
