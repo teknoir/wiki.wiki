@@ -29,7 +29,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 ![](https://i.ibb.co/ggK6F8P/divider.png)
 
-# Getting Started  
+## Getting Started  
 
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Create-New-Account)  
@@ -44,7 +44,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 ### Crash Courses 
 * _[The Smarter Security Cam (UC)]()_  
 
-# Device Management  
+## Device Management  
 
 ### Add, Edit & Delete  
 * [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
@@ -65,7 +65,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 ### Updating Apps
 * _[Update App (UC)]()_  
 
-# Training
+## Training
 
-# App Store
+## App Store
 
