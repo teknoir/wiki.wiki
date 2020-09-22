@@ -20,18 +20,23 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * Apps  
 * Troubleshooting Devices  
 
-**3. Application Development**  
+**3. Application Management**  
 * Creating Apps  
 * Publishing Apps  
 * Updating Apps  
 
-**4. Training**  
+**4. Application Development**  
+* Creating Apps  
+* Publishing Apps  
+* Updating Apps  
+
+**5. Training**  
 * Creating Models   
 * Publishing Models
 * Updating Models   
 
-**5. App Store**  
-* Managing Apps   
+**6. App Store**  
+* Managing Account Page   
 * Managing Ratings & Reviews
 
 ![](https://i.ibb.co/ggK6F8P/divider.png)
@@ -64,7 +69,21 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 * _[Troubleshoot Remote Device (UC)]()_  
 
-## 3. Application Development  
+## 3. Application Management  
+
+### Add, Edit & Delete  
+* [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
+* _[Edit Device (UC)]()_  
+* [Delete Device](https://github.com/teknoir/wiki/wiki/Delete-Device)  
+### Apps
+* _[Add App To Device (UC)]()_   
+* _[Delete App From Device (UC)]()_  
+### Troubleshooting Devices  
+* [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
+* _[Troubleshoot Remote Device (UC)]()_  
+
+## 4. Application Development  
+
 ### Creating Apps
 * _[Create New App (UC)]()_  
 ### Publishing Apps
@@ -72,7 +91,8 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Apps
 * _[Update App (UC)]()_  
 
-## 4. Training   
+## 5. AI Training   
+
 ### Creating Models
 * _[Create New Model (UC)]()_  
 ### Publishing Models
@@ -80,8 +100,9 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Models
 * _[Update New Model (UC)]()_  
 
-## 5. App Store   
-### Managing Apps   
+## 6. App Store   
+
+### Managing Account Page   
 * _[Add/Delete App From Account (UC)]()_  
 ### Managing Ratings & Reviews   
 * _[View User Ratings (UC)]()_ 
