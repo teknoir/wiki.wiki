@@ -8,7 +8,7 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 ## Table of Contents
 
-**Getting Started** 
+**Getting Started**  
 Account Management  
 The Platform  
 Crash Courses  
