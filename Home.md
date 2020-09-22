@@ -31,6 +31,8 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * Updating Models   
 
 **App Store**  
+* Managing Apps   
+* Managing Ratings & Reviews
 
 ![](https://i.ibb.co/ggK6F8P/divider.png)
 
@@ -70,7 +72,13 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Apps
 * _[Update App (UC)]()_  
 
-## Training
+## Training   
+### Creating Models
+* _[Create New Model (UC)]()_  
+### Publishing Models
+* _[Publish New Model to App Store (UC)]()_ 
+### Updating Models
+* _[Update New Model (UC)]()_  
 
 ## App Store
 
