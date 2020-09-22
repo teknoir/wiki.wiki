@@ -34,9 +34,11 @@ Here you will find our constantly growing archive of guides and tutorials that w
 
 # Application Development  
 ### Creating Apps
-* [Create New App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
+* [Create New App (UC)]()  
+### Publishing Apps
+* [Publish App to App Store (UC)]() 
 ### Updating Apps
-* [Update App](https://github.com/teknoir/wiki/wiki/Updating-Apps)  
+* [Update App (UC)]()  
 
 # Training
 
