@@ -25,21 +25,21 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * [User Permissions](https://github.com/teknoir/wiki/wiki#user-permissions)  
 * [Security & Integrity](https://github.com/teknoir/wiki/wiki#security--integrity)  
 
-**4. Application Management**  
-* Your Subscriptions  
-* Your Apps  
-* Ratings & Review  
-* Billing & Payments  
+**[4. Application Management](https://github.com/teknoir/wiki/wiki#4-application-management)**  
+* [Your Subscriptions](https://github.com/teknoir/wiki/wiki#your-subscriptions)  
+* [Your Apps](https://github.com/teknoir/wiki/wiki#your-apps)  
+* [Ratings & Reviews](https://github.com/teknoir/wiki/wiki#ratings--reviews)  
+* [Billing & Payments](https://github.com/teknoir/wiki/wiki#billing--payments)  
 
-**5. Application Development**  
-* Creating Apps  
-* Publishing Apps  
-* Updating Apps  
+**[5. Application Development](https://github.com/teknoir/wiki/wiki#5-application-development)**  
+* [Creating Apps](https://github.com/teknoir/wiki/wiki#creating-apps)  
+* [Publishing Apps](https://github.com/teknoir/wiki/wiki#publishing-apps)  
+* [Updating Apps](https://github.com/teknoir/wiki/wiki#updating-apps)  
 
-**6. Training**  
-* Creating Models   
-* Publishing Models
-* Updating Models   
+**[6. Training](https://github.com/teknoir/wiki/wiki#6-ai-training)**  
+* [Creating Models](https://github.com/teknoir/wiki/wiki#creating-models)   
+* [Publishing Models](https://github.com/teknoir/wiki/wiki#publishing-models)
+* [Updating Models](https://github.com/teknoir/wiki/wiki#updating-models)   
 
 ![](https://i.ibb.co/ggK6F8P/divider.png)
 
