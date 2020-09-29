@@ -59,7 +59,9 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * _Features (UC)_ 
 
 ### Crash Courses 
-* _The Smarter Device (UC)_  
+* _Your First Device (UC)_  
+* _Your First App (UC)_  
+* _Your First AI Model (UC)_  
 
 ## 2. Device Management  
 
