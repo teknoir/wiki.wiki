@@ -54,7 +54,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * _[Features (UC)]()_ 
 
 ### Crash Courses 
-* _[The Smarter Security Cam (UC)]()_  
+* _[The Smarter Device You Need (UC)]()_  
 
 ## 2. Device Management  
 
@@ -69,20 +69,27 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
 * _[Troubleshoot Remote Device (UC)]()_  
 
-## 3. Application Management  
+## 3. User Management  
 
-### Add, Edit & Delete  
-* [Add New Device](https://github.com/teknoir/wiki/wiki/Add-New-Device)  
-* _[Edit Device (UC)]()_  
-* [Delete Device](https://github.com/teknoir/wiki/wiki/Delete-Device)  
-### Apps
-* _[Add App To Device (UC)]()_   
-* _[Delete App From Device (UC)]()_  
-### Troubleshooting Devices  
-* [Troubleshoot Local Device](https://github.com/teknoir/wiki/wiki/Troubleshooting-Devices)  
-* _[Troubleshoot Remote Device (UC)]()_  
+### View Users  
+* _[View All Users (UC)]()_   
+* _[Manage Filtering (UC)]()_  
+### Users
+* _[Manage User Access (UC)]()_   
+* _[Invite User (UC)]()_  
+### Billing & Payments   
+* _[Manage User Payments (UC)]()_  
 
-## 4. Application Development  
+## 4. Application Management  
+
+### View Apps  
+* _[Your Apps (UC)]()_   
+### Licensing   
+* _[Manage App License (UC)]()_  
+### Billing & Payments   
+* _[Manage App Billing (UC)]()_  
+
+## 5. Application Development  
 
 ### Creating Apps
 * _[Create New App (UC)]()_  
@@ -91,7 +98,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Apps
 * _[Update App (UC)]()_  
 
-## 5. AI Training   
+## 6. AI Training   
 
 ### Creating Models
 * _[Create New Model (UC)]()_  
@@ -100,11 +107,11 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Updating Models
 * _[Update New Model (UC)]()_  
 
-## 6. App Store   
+## 7. App Store   
 
-### Managing Account Page   
-* _[Add/Delete App From Account (UC)]()_  
-### Managing Ratings & Reviews   
+### Account Page   
+* _[Customize Your Account Page (UC)]()_  
+### Ratings & Reviews   
 * _[View User Ratings (UC)]()_ 
 * _[Report User Ratings (UC)]()_ 
 
