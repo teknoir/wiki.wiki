@@ -10,7 +10,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 
 ## Table of Contents
 
-**1. Getting Started**  
+**[1. Getting Started](https://github.com/teknoir/wiki/wiki#1-getting-started)**  
 * [Account Management](https://github.com/teknoir/wiki/wiki#account-management)  
 * [The Platform](https://github.com/teknoir/wiki/wiki#the-platform)  
 * [Crash Courses](https://github.com/teknoir/wiki/wiki#crash-courses)  
