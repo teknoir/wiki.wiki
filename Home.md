@@ -41,10 +41,6 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * Publishing Models
 * Updating Models   
 
-**7. App Store**  
-* Account Page   
-* Ratings & Reviews
-
 ![](https://i.ibb.co/ggK6F8P/divider.png)
 
 ## 1. Getting Started  
