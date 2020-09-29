@@ -20,24 +20,29 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * Apps  
 * Troubleshooting Devices  
 
-**3. Application Management**  
+**3. User Management**  
+* User List  
+* User Permissions  
+* Security & Integrity  
+
+**4. Application Management**  
+* Your Subscriptions  
+* Your Apps  
+* Billing & Payments  
+
+**5. Application Development**  
 * Creating Apps  
 * Publishing Apps  
 * Updating Apps  
 
-**4. Application Development**  
-* Creating Apps  
-* Publishing Apps  
-* Updating Apps  
-
-**5. Training**  
+**6. Training**  
 * Creating Models   
 * Publishing Models
 * Updating Models   
 
-**6. App Store**  
-* Managing Account Page   
-* Managing Ratings & Reviews
+**7. App Store**  
+* Account Page   
+* Ratings & Reviews
 
 ![](https://i.ibb.co/ggK6F8P/divider.png)
 
@@ -77,7 +82,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * _Manage User Access (UC)_   
 * _Invite User (UC)_  
 ### Security & Integrity
-* _Manage Users' Account (UC)_   
+* _Manage User Accounts (UC)_   
 
 ## 4. Application Management  
 
