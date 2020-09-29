@@ -45,9 +45,9 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Create-New-Account)  
-* _[Manage Account Info (UC)]()_  
-* _[Manage Billing & Payments (UC)]()_  
-* _[Delete Account (UC)]()_ 
+* _Manage Account Info (UC)_  
+* _Manage Billing & Payments (UC)_  
+* _Delete Account (UC)_ 
 
 ### The Platform 
 * _[Introduction (UC)]()_  
