@@ -45,8 +45,8 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Create-New-Account)  
-* _[Manage Account (UC)]()_  
-* _[Manage Billing (UC)]()_  
+* _[Manage Account Info (UC)]()_  
+* _[Manage Billing & Payments (UC)]()_  
 * _[Delete Account (UC)]()_ 
 
 ### The Platform 
@@ -71,23 +71,27 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 
 ## 3. User Management  
 
-### View Users  
-* _[View All Users (UC)]()_   
+### User List  
 * _[Manage Filtering (UC)]()_  
-### Users
+### User Permissions
 * _[Manage User Access (UC)]()_   
 * _[Invite User (UC)]()_  
-### Billing & Payments   
-* _[Manage User Payments (UC)]()_  
+### Security
+* _[Manage User Access (UC)]()_   
+* _[Invite User (UC)]()_  
 
 ## 4. Application Management  
 
-### View Apps  
-* _[Your Apps (UC)]()_   
+### Your Subscriptions  
+* _[Manage App Subscriptions (UC)]()_   
+### Your Apps  
+* _[Edit App Info (UC)]()_   
+* _[Customize App Page (UC)]()_   
 ### Licensing   
-* _[Manage App License (UC)]()_  
+* _[Manage App Licensing (UC)]()_  
 ### Billing & Payments   
-* _[Manage App Billing (UC)]()_  
+* _[Manage Billing (UC)]()_  
+* _[View Payments (UC)]()_  
 
 ## 5. Application Development  
 
