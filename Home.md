@@ -52,7 +52,6 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Account Management  
 * [Create New Account](https://github.com/teknoir/wiki/wiki/Create-New-Account)  
 * _Manage Account (UC)_  
-* _Manage App Store Page (UC)_  
 * _Manage Billing & Payments (UC)_  
 * _Delete Account (UC)_ 
 
@@ -93,8 +92,8 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Your Subscriptions  
 * _Manage App Subscriptions (UC)_   
 ### Your Apps  
-* _Edit App Info (UC)_   
-* _Customize App Page (UC)_   
+* _Edit Your App Store Page (UC)_   
+* _Edit App Pages (UC)_   
 * _Manage App Licensing (UC)_  
 * _Manage App Users (UC)_  
 ### Ratings & Reviews  
