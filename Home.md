@@ -15,15 +15,15 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * [The Platform](https://github.com/teknoir/wiki/wiki#the-platform)  
 * [Crash Courses](https://github.com/teknoir/wiki/wiki#crash-courses)  
 
-**2. Device Management**  
-* Add, Edit & Delete  
-* Apps  
-* Troubleshooting Devices  
+**[2. Device Management](https://github.com/teknoir/wiki/wiki#2-device-management)**  
+* [Add, Edit & Delete](https://github.com/teknoir/wiki/wiki#add-edit--delete)  
+* [Apps](https://github.com/teknoir/wiki/wiki#apps)  
+* [Troubleshooting Devices](https://github.com/teknoir/wiki/wiki#troubleshooting-devices)  
 
-**3. User Management**  
-* User List  
-* User Permissions  
-* Security & Integrity  
+**[3. User Management](https://github.com/teknoir/wiki/wiki#3-user-management)**  
+* [User List](https://github.com/teknoir/wiki/wiki#user-list)  
+* [User Permissions](https://github.com/teknoir/wiki/wiki#user-permissions)  
+* [Security & Integrity](https://github.com/teknoir/wiki/wiki#security--integrity)  
 
 **4. Application Management**  
 * Your Subscriptions  
