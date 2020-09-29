@@ -54,7 +54,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * _Features (UC)_ 
 
 ### Crash Courses 
-* _The Smarter Device You Need (UC)_  
+* _The Smarter Device (UC)_  
 
 ## 2. Device Management  
 
@@ -77,8 +77,7 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 * _Manage User Access (UC)_   
 * _Invite User (UC)_  
 ### Security & Integrity
-* _Manage User Account (UC)_   
-* _Invite User (UC)_  
+* _Manage Users' Account (UC)_   
 
 ## 4. Application Management  
 
@@ -87,8 +86,8 @@ _**Please note that this wiki is under construction (UC). We're working on getti
 ### Your Apps  
 * _Edit App Info (UC)_   
 * _Customize App Page (UC)_   
-### Licensing   
 * _Manage App Licensing (UC)_  
+* _Manage App Users (UC)_  
 ### Billing & Payments   
 * _Manage Billing (UC)_  
 * _View Payments (UC)_  
